@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="525" viewBox="0 0 920 525" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Designer, executor and gate">
+<title>Designer, executor and gate</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a525a"/></marker></defs>
+<rect width="920" height="525" fill="#ffffff"/>
+<rect x="30" y="40" width="230" height="90" rx="8" fill="#e8f0fb" stroke="#3d6fb6" stroke-width="1.5"/>
+<text x="145.0" y="72.0" text-anchor="middle" font-size="15" fill="#1d2329" font-weight="600">Designer</text>
+<text x="145.0" y="90.0" text-anchor="middle" font-size="13" fill="#3c4650">stronger model</text>
+<text x="145.0" y="108.0" text-anchor="middle" font-size="13" fill="#3c4650">writes spec, splits work</text>
+<rect x="345" y="40" width="230" height="90" rx="8" fill="#eaf6ec" stroke="#3d8a4f" stroke-width="1.5"/>
+<text x="460.0" y="72.0" text-anchor="middle" font-size="15" fill="#1d2329" font-weight="600">Executor</text>
+<text x="460.0" y="90.0" text-anchor="middle" font-size="13" fill="#3c4650">local model</text>
+<text x="460.0" y="108.0" text-anchor="middle" font-size="13" fill="#3c4650">implements one item</text>
+<rect x="660" y="40" width="230" height="90" rx="8" fill="#fdf3e3" stroke="#b7832f" stroke-width="1.5"/>
+<text x="775.0" y="72.0" text-anchor="middle" font-size="15" fill="#1d2329" font-weight="600">Verify gate</text>
+<text x="775.0" y="90.0" text-anchor="middle" font-size="13" fill="#3c4650">deterministic check</text>
+<text x="775.0" y="108.0" text-anchor="middle" font-size="13" fill="#3c4650">decides done</text>
+<path d="M 260 85 L 345 85" fill="none" stroke="#4a525a" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="302" y="76" text-anchor="middle" font-size="12" fill="#4a525a" font-style="italic">bounded item</text>
+<path d="M 575 85 L 660 85" fill="none" stroke="#4a525a" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="617" y="76" text-anchor="middle" font-size="12" fill="#4a525a" font-style="italic">candidate</text>
+<path d="M 775 130 L 775 165 L 460 165 L 460 130" fill="none" stroke="#4a525a" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="617" y="182" text-anchor="middle" font-size="12" fill="#4a525a" font-style="italic">fail: retry with the failure</text>
+<path d="M 700 130 L 700 205 L 145 205 L 145 130" fill="none" stroke="#4a525a" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#ah)"/>
+<text x="420" y="222" text-anchor="middle" font-size="12" fill="#4a525a" font-weight="normal">repeated failure: designer re-splits the item</text>
+<rect x="30" y="245" width="860" height="260" rx="12" fill="none" stroke="#5b6570" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="42" y="265" font-size="13" font-weight="600" fill="#5b6570">Harness mechanisms around the executor</text>
+<rect x="55" y="280" width="250" height="92" rx="8" fill="#ffffff" stroke="#5b6570" stroke-width="1.5"/>
+<text x="180.0" y="313.0" text-anchor="middle" font-size="15" fill="#1d2329" font-weight="600">Bounded items</text>
+<text x="180.0" y="331.0" text-anchor="middle" font-size="13" fill="#3c4650">write fresh fragments;</text>
+<text x="180.0" y="349.0" text-anchor="middle" font-size="13" fill="#3c4650">do not extend big files</text>
+<rect x="335" y="280" width="250" height="92" rx="8" fill="#ffffff" stroke="#5b6570" stroke-width="1.5"/>
+<text x="460.0" y="313.0" text-anchor="middle" font-size="15" fill="#1d2329" font-weight="600">Phase shaping</text>
+<text x="460.0" y="331.0" text-anchor="middle" font-size="13" fill="#3c4650">investigate, draft, refine</text>
+<text x="460.0" y="349.0" text-anchor="middle" font-size="13" fill="#3c4650">for writing tasks</text>
+<rect x="615" y="280" width="250" height="92" rx="8" fill="#ffffff" stroke="#5b6570" stroke-width="1.5"/>
+<text x="740.0" y="313.0" text-anchor="middle" font-size="15" fill="#1d2329" font-weight="600">Debug loop</text>
+<text x="740.0" y="331.0" text-anchor="middle" font-size="13" fill="#3c4650">gate result prepended</text>
+<text x="740.0" y="349.0" text-anchor="middle" font-size="13" fill="#3c4650">to the agent&#x27;s own shell call</text>
+<rect x="55" y="390" width="250" height="92" rx="8" fill="#ffffff" stroke="#5b6570" stroke-width="1.5"/>
+<text x="180.0" y="423.0" text-anchor="middle" font-size="15" fill="#1d2329" font-weight="600">Flail detection</text>
+<text x="180.0" y="441.0" text-anchor="middle" font-size="13" fill="#3c4650">reads far exceed edits</text>
+<text x="180.0" y="459.0" text-anchor="middle" font-size="13" fill="#3c4650">with no progress</text>
+<rect x="335" y="390" width="250" height="92" rx="8" fill="#ffffff" stroke="#5b6570" stroke-width="1.5"/>
+<text x="460.0" y="423.0" text-anchor="middle" font-size="15" fill="#1d2329" font-weight="600">Liveness rule</text>
+<text x="460.0" y="441.0" text-anchor="middle" font-size="13" fill="#3c4650">never remove the tool a</text>
+<text x="460.0" y="459.0" text-anchor="middle" font-size="13" fill="#3c4650">constraint needs</text>
+<rect x="615" y="390" width="250" height="92" rx="8" fill="#ffffff" stroke="#5b6570" stroke-width="1.5"/>
+<text x="740.0" y="423.0" text-anchor="middle" font-size="15" fill="#1d2329" font-weight="600">Selection by gate</text>
+<text x="740.0" y="441.0" text-anchor="middle" font-size="13" fill="#3c4650">best-of-N picks by</text>
+<text x="740.0" y="459.0" text-anchor="middle" font-size="13" fill="#3c4650">check results, not votes</text>
+</svg>

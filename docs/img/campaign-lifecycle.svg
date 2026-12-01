@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="700" viewBox="0 0 920 700" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Campaign lifecycle">
+<title>Campaign lifecycle</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a525a"/></marker></defs>
+<rect width="920" height="700" fill="#ffffff"/>
+<rect x="310" y="20" width="300" height="62" rx="8" fill="#e8f0fb" stroke="#3d6fb6" stroke-width="1.5"/>
+<text x="460.0" y="47.0" text-anchor="middle" font-size="15" fill="#1d2329" font-weight="600">Plan file</text>
+<text x="460.0" y="65.0" text-anchor="middle" font-size="13" fill="#3c4650">items, dependencies, checks; durable state</text>
+<rect x="310" y="110" width="300" height="62" rx="8" fill="#f4f6f8" stroke="#5b6570" stroke-width="1.5"/>
+<text x="460.0" y="137.0" text-anchor="middle" font-size="15" fill="#1d2329" font-weight="600">Campaign worktree</text>
+<text x="460.0" y="155.0" text-anchor="middle" font-size="13" fill="#3c4650">seeded from the best prior run</text>
+<rect x="310" y="200" width="300" height="62" rx="8" fill="#f4f6f8" stroke="#5b6570" stroke-width="1.5"/>
+<text x="460.0" y="227.0" text-anchor="middle" font-size="15" fill="#1d2329" font-weight="600">Next ready item</text>
+<text x="460.0" y="245.0" text-anchor="middle" font-size="13" fill="#3c4650">all dependencies done</text>
+<rect x="310" y="290" width="300" height="62" rx="8" fill="#eaf6ec" stroke="#3d8a4f" stroke-width="1.5"/>
+<text x="460.0" y="317.0" text-anchor="middle" font-size="15" fill="#1d2329" font-weight="600">Item session</text>
+<text x="460.0" y="335.0" text-anchor="middle" font-size="13" fill="#3c4650">fresh context, memory, supervisor</text>
+<rect x="310" y="380" width="300" height="62" rx="8" fill="#fdf3e3" stroke="#b7832f" stroke-width="1.5"/>
+<text x="460.0" y="407.0" text-anchor="middle" font-size="15" fill="#1d2329" font-weight="600">Verify gate</text>
+<text x="460.0" y="425.0" text-anchor="middle" font-size="13" fill="#3c4650">deterministic; classifies the run</text>
+<path d="M 460 82 L 460 110" fill="none" stroke="#4a525a" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M 460 172 L 460 200" fill="none" stroke="#4a525a" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M 460 262 L 460 290" fill="none" stroke="#4a525a" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M 460 352 L 460 380" fill="none" stroke="#4a525a" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="670" y="290" width="220" height="62" rx="8" fill="#f1ecf9" stroke="#7356a8" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="780.0" y="317.0" text-anchor="middle" font-size="15" fill="#1d2329" font-weight="600">Best-of-N (optional)</text>
+<text x="780.0" y="335.0" text-anchor="middle" font-size="13" fill="#3c4650">N attempts, pick by gate</text>
+<path d="M 610 321 L 670 321" fill="none" stroke="#4a525a" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#ah)"/>
+<rect x="40" y="490" width="250" height="62" rx="8" fill="#eaf6ec" stroke="#3d8a4f" stroke-width="1.5"/>
+<text x="165.0" y="517.0" text-anchor="middle" font-size="15" fill="#1d2329" font-weight="600">Pass</text>
+<text x="165.0" y="535.0" text-anchor="middle" font-size="13" fill="#3c4650">checkpoint commit</text>
+<rect x="335" y="490" width="250" height="62" rx="8" fill="#fdf3e3" stroke="#b7832f" stroke-width="1.5"/>
+<text x="460.0" y="517.0" text-anchor="middle" font-size="15" fill="#1d2329" font-weight="600">Task failure</text>
+<text x="460.0" y="535.0" text-anchor="middle" font-size="13" fill="#3c4650">record what failed; retry</text>
+<rect x="630" y="490" width="250" height="62" rx="8" fill="#fbeaea" stroke="#b44a4a" stroke-width="1.5"/>
+<text x="755.0" y="517.0" text-anchor="middle" font-size="15" fill="#1d2329" font-weight="600">Harness error</text>
+<text x="755.0" y="535.0" text-anchor="middle" font-size="13" fill="#3c4650">reopen, then needs review</text>
+<path d="M 400 442 L 165 490" fill="none" stroke="#4a525a" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M 460 442 L 460 490" fill="none" stroke="#4a525a" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M 520 442 L 755 490" fill="none" stroke="#4a525a" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M 40 521 L 20 521 L 20 231 L 310 231" fill="none" stroke="#4a525a" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="26" y="380" text-anchor="start" font-size="12" fill="#4a525a" font-style="italic">next item</text>
+<rect x="40" y="600" width="250" height="78" rx="8" fill="#e8f0fb" stroke="#3d6fb6" stroke-width="1.5"/>
+<text x="165.0" y="626.0" text-anchor="middle" font-size="15" fill="#1d2329" font-weight="600">Land</text>
+<text x="165.0" y="644.0" text-anchor="middle" font-size="13" fill="#3c4650">after every item passes:</text>
+<text x="165.0" y="662.0" text-anchor="middle" font-size="13" fill="#3c4650">gate exact commit, open PR</text>
+<path d="M 165 552 L 165 600" fill="none" stroke="#4a525a" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="630" y="600" width="250" height="62" rx="8" fill="#f4f6f8" stroke="#5b6570" stroke-width="1.5"/>
+<text x="755.0" y="627.0" text-anchor="middle" font-size="15" fill="#1d2329" font-weight="600">Human review</text>
+<text x="755.0" y="645.0" text-anchor="middle" font-size="13" fill="#3c4650">resolve: done or failed</text>
+<path d="M 755 552 L 755 600" fill="none" stroke="#4a525a" stroke-width="1.6" marker-end="url(#ah)"/>
+</svg>

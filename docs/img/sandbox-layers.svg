@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="520" viewBox="0 0 860 520" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Layers around a tool call">
+<title>Layers around a tool call</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a525a"/></marker></defs>
+<rect width="860" height="520" fill="#ffffff"/>
+<rect x="20" y="20" width="820" height="480" rx="14" fill="#f8f5fd" stroke="#7356a8" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="40" y="46" text-anchor="start" font-size="14" fill="#7356a8" font-weight="600">Direction: one microVM per session (planned)</text>
+<rect x="60" y="66" width="740" height="414" rx="12" fill="#fbeeee" stroke="#b44a4a" stroke-width="1.5"/>
+<text x="80" y="92" text-anchor="start" font-size="14" fill="#8a2f2f" font-weight="600">OS sandbox for agent shells</text>
+<text x="80" y="112" text-anchor="start" font-size="13" fill="#3c4650" font-weight="normal">separate user, scrubbed environment, bubblewrap + seccomp,</text>
+<text x="80" y="130" text-anchor="start" font-size="13" fill="#3c4650" font-weight="normal">own network namespace, egress only through a proxy, harness state read-only</text>
+<rect x="100" y="150" width="660" height="310" rx="12" fill="#fdf3e3" stroke="#b7832f" stroke-width="1.5"/>
+<text x="120" y="176" text-anchor="start" font-size="14" fill="#8a5d16" font-weight="600">In-process policy</text>
+<text x="120" y="196" text-anchor="start" font-size="13" fill="#3c4650" font-weight="normal">path jail on file tools, shell command policy, egress allowlist, fail closed</text>
+<rect x="140" y="216" width="580" height="224" rx="12" fill="#e8f0fb" stroke="#3d6fb6" stroke-width="1.5"/>
+<text x="160" y="242" text-anchor="start" font-size="14" fill="#27508a" font-weight="600">Approval</text>
+<text x="160" y="262" text-anchor="start" font-size="13" fill="#3c4650" font-weight="normal">mutating calls wait for a human in a client; no policy means deny</text>
+<rect x="180" y="282" width="500" height="138" rx="12" fill="#eaf6ec" stroke="#3d8a4f" stroke-width="1.5"/>
+<text x="200" y="308" text-anchor="start" font-size="14" fill="#2b6a3a" font-weight="600">Schema gating</text>
+<text x="200" y="328" text-anchor="start" font-size="13" fill="#3c4650" font-weight="normal">each role and phase is offered only the tools it needs</text>
+<rect x="330" y="350" width="200" height="50" rx="8" fill="#ffffff" stroke="#5b6570" stroke-width="1.5"/>
+<text x="430.0" y="380.0" text-anchor="middle" font-size="15" fill="#1d2329" font-weight="600">Tool call</text>
+</svg>

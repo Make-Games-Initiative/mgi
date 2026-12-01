@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Two-tier supervision">
+<title>Two-tier supervision</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#4a525a"/></marker></defs>
+<rect width="900" height="470" fill="#ffffff"/>
+<rect x="20" y="170" width="180" height="80" rx="8" fill="#eaf6ec" stroke="#3d8a4f" stroke-width="1.5"/>
+<text x="110.0" y="206.0" text-anchor="middle" font-size="15" fill="#1d2329" font-weight="600">Primary agent</text>
+<text x="110.0" y="224.0" text-anchor="middle" font-size="13" fill="#3c4650">works the item</text>
+<rect x="260" y="40" width="270" height="80" rx="8" fill="#fdf3e3" stroke="#b7832f" stroke-width="1.5"/>
+<text x="395.0" y="76.0" text-anchor="middle" font-size="15" fill="#1d2329" font-weight="600">Tripwires</text>
+<text x="395.0" y="94.0" text-anchor="middle" font-size="13" fill="#3c4650">no edits, no novelty, no progress</text>
+<path d="M 200 210 L 260 80" fill="none" stroke="#4a525a" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M 530 80 L 590 210" fill="none" stroke="#4a525a" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="260" y="170" width="270" height="80" rx="8" fill="#fdf3e3" stroke="#b7832f" stroke-width="1.5"/>
+<text x="395.0" y="206.0" text-anchor="middle" font-size="15" fill="#1d2329" font-weight="600">Tier 1: direction</text>
+<text x="395.0" y="224.0" text-anchor="middle" font-size="13" fill="#3c4650">goal vs. the agent&#x27;s stated plan</text>
+<path d="M 200 210 L 260 210" fill="none" stroke="#4a525a" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M 530 210 L 590 210" fill="none" stroke="#4a525a" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="260" y="300" width="270" height="80" rx="8" fill="#fdf3e3" stroke="#b7832f" stroke-width="1.5"/>
+<text x="395.0" y="336.0" text-anchor="middle" font-size="15" fill="#1d2329" font-weight="600">Tier 2: evidence</text>
+<text x="395.0" y="354.0" text-anchor="middle" font-size="13" fill="#3c4650">checks artifacts, not reasoning</text>
+<path d="M 200 210 L 260 340" fill="none" stroke="#4a525a" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M 530 340 L 590 210" fill="none" stroke="#4a525a" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="590" y="170" width="110" height="80" rx="8" fill="#f4f6f8" stroke="#5b6570" stroke-width="1.5"/>
+<text x="645.0" y="215.0" text-anchor="middle" font-size="15" fill="#1d2329" font-weight="600">Verdict</text>
+<rect x="750" y="40" width="130" height="80" rx="8" fill="#eaf6ec" stroke="#3d8a4f" stroke-width="1.5"/>
+<text x="815.0" y="85.0" text-anchor="middle" font-size="15" fill="#1d2329" font-weight="600">Continue</text>
+<path d="M 700 210 L 750 80" fill="none" stroke="#4a525a" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="750" y="170" width="130" height="80" rx="8" fill="#e8f0fb" stroke="#3d6fb6" stroke-width="1.5"/>
+<text x="815.0" y="197.0" text-anchor="middle" font-size="15" fill="#1d2329" font-weight="600">Steer</text>
+<text x="815.0" y="215.0" text-anchor="middle" font-size="13" fill="#3c4650">note into</text>
+<text x="815.0" y="233.0" text-anchor="middle" font-size="13" fill="#3c4650">next step</text>
+<path d="M 700 210 L 750 210" fill="none" stroke="#4a525a" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="750" y="300" width="130" height="80" rx="8" fill="#fbeaea" stroke="#b44a4a" stroke-width="1.5"/>
+<text x="815.0" y="327.0" text-anchor="middle" font-size="15" fill="#1d2329" font-weight="600">Halt</text>
+<text x="815.0" y="345.0" text-anchor="middle" font-size="13" fill="#3c4650">park item</text>
+<text x="815.0" y="363.0" text-anchor="middle" font-size="13" fill="#3c4650">for review</text>
+<path d="M 700 210 L 750 340" fill="none" stroke="#4a525a" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="450" y="420" text-anchor="middle" font-size="13" fill="#3c4650" font-weight="normal">Runs at checkpoints between steps. It never kills a run by itself:</text>
+<text x="450" y="440" text-anchor="middle" font-size="13" fill="#3c4650" font-weight="normal">a halt stops the loop and parks the item for a human.</text>
+</svg>
